@@ -2,6 +2,10 @@
 
 This project is a demonstration of how to create and deploy a simple server that adheres to the Model-Context-Protocol (MCP). It provides a basic tool that can be called by an MCP client, such as an AI model like Claude.
 
+<a href="https://glama.ai/mcp/servers/@AdarshChaudhary03/mcp-server-deployment">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@AdarshChaudhary03/mcp-server-deployment/badge" alt="Server Deployment Demo MCP server" />
+</a>
+
 ## Overview
 
 The Model-Context-Protocol (MCP) is a specification for communication between a large language model (or other AI agent) and a local development environment. It allows the model to access local context and execute tools securely.
